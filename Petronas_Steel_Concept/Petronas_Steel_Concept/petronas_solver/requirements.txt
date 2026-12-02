@@ -1,0 +1,10 @@
+numpy
+scipy
+threadpoolctl
+matplotlib
+PySide6-Essentials
+reportlab
+pytest
+ezdxf
+openpyxl
+pypdf

@@ -1,0 +1,123 @@
+
+Simply supported beam with uniform load
+=======================================
+Quantity | Reference | Solver | Abs error | Rel error | Pass/fail
+---------+-----------+--------+-----------+-----------+----------
+vertical reaction at node 1 [N] | 30000 | 30000 | 8.149e-10 | 2.716e-14 | PASS
+vertical reaction at node 2 [N] | 30000 | 30000 | 2.328e-10 | 7.761e-15 | PASS
+maximum sagging moment (midspan) [N*m] | 45000 | 45000 | 2.445e-09 | 5.433e-14 | PASS
+maximum vertical deflection (midspan) [m] | -0.010546875 | -0.010546875 | 2.828e-16 | 2.681e-14 | PASS
+
+Reference comparison uses 8 elements per original member.
+
+Midspan vertical deflection refinement
+Elements/member | Solver value | Abs error to ref | Change from previous
+-----------------+--------------+-----------------+---------------------
+              1 | -0.0084375 m | 2.109e-03 | n/a
+              2 | -0.010546875 m | 3.469e-18 | 2.109e-03
+              4 | -0.010546875 m | 2.776e-17 | 2.429e-17
+              8 | -0.010546875 m | 2.828e-16 | 3.105e-16
+
+Cantilever with transverse tip load
+===================================
+Quantity | Reference | Solver | Abs error | Rel error | Pass/fail
+---------+-----------+--------+-----------+-----------+----------
+support reaction node 1 FZ [N] | 5000 | 5000 | 1.819e-12 | 3.638e-16 | PASS
+support reaction node 1 MY [N*m] | -15000 | -15000 | 1.819e-12 | 1.213e-16 | PASS
+maximum internal moment magnitude [N*m] | 15000 | 15000 | 1.819e-12 | 1.213e-16 | PASS
+tip vertical displacement [m] | -0.01125 | -0.01125 | 1.735e-18 | 1.542e-16 | PASS
+
+Tip vertical displacement refinement
+Elements/member | Solver value | Abs error to ref | Change from previous
+-----------------+--------------+-----------------+---------------------
+              1 | -0.01125 m | 1.735e-18 | n/a
+              2 | -0.01125 m | 6.939e-18 | 8.674e-18
+              4 | -0.01125 m | 7.806e-17 | 7.112e-17
+              8 | -0.01125 m | 1.703e-15 | 1.625e-15
+
+Symmetric pinned-top portal idealization under lateral load
+===========================================================
+Quantity | Reference | Solver | Abs error | Rel error | Pass/fail
+---------+-----------+--------+-----------+-----------+----------
+base reaction node 1 FX [N] | -5000 | -5000 | 0.000e+00 | 0.000e+00 | PASS
+base reaction node 1 MY [N*m] | -15000 | -15000 | 1.819e-12 | 1.213e-16 | PASS
+base reaction node 2 FX [N] | -5000 | -5000 | 0.000e+00 | 0.000e+00 | PASS
+base reaction node 2 MY [N*m] | -15000 | -15000 | 1.819e-12 | 1.213e-16 | PASS
+maximum column internal moment magnitude [N*m] | 15000 | 15000 | 1.819e-12 | 1.213e-16 | PASS
+pinned column-top end moment [N*m] | 0 | 0 | 0.000e+00 | n/a (zero ref) | PASS
+top-node sway at node 3 [m] | 0.0028125 | 0.0028125 | 4.337e-19 | 1.542e-16 | PASS
+top-node sway at node 4 [m] | 0.0028125 | 0.0028125 | 4.337e-19 | 1.542e-16 | PASS
+
+Top-node UX sway refinement
+Elements/member | Solver value | Abs error to ref | Change from previous
+-----------------+--------------+-----------------+---------------------
+              1 | 0.0028125 m | 4.337e-19 | n/a
+              2 | 0.0028125 m | 4.337e-19 | 8.674e-19
+              4 | 0.0028125 m | 1.344e-17 | 1.388e-17
+              8 | 0.0028125 m | 2.264e-16 | 2.398e-16
+
+Top-end local moments are recovered from the solved member stiffness and releases.
+
+Petronas full-model equilibrium
+===============================
+BLOCKED / FAIL: the saved Petronas test load could not be solved; the solver reported: The free stiffness matrix is singular or numerically singular; check supports, connectivity, releases, and diaphragm constraints.
+No reactions or equilibrium pass are claimed.
+
+Simply supported beam with uniform load
+=======================================
+Quantity | Reference | Solver | Abs error | Rel error | Pass/fail
+---------+-----------+--------+-----------+-----------+----------
+vertical reaction at node 1 [N] | 30000 | 30000 | 8.149e-10 | 2.716e-14 | PASS
+vertical reaction at node 2 [N] | 30000 | 30000 | 2.328e-10 | 7.761e-15 | PASS
+maximum sagging moment (midspan) [N*m] | 45000 | 45000 | 2.445e-09 | 5.433e-14 | PASS
+maximum vertical deflection (midspan) [m] | -0.010546875 | -0.010546875 | 2.828e-16 | 2.681e-14 | PASS
+
+Reference comparison uses 8 elements per original member.
+
+Midspan vertical deflection refinement
+Elements/member | Solver value | Abs error to ref | Change from previous
+-----------------+--------------+-----------------+---------------------
+              1 | -0.0084375 m | 2.109e-03 | n/a
+              2 | -0.010546875 m | 3.469e-18 | 2.109e-03
+              4 | -0.010546875 m | 2.776e-17 | 2.429e-17
+              8 | -0.010546875 m | 2.828e-16 | 3.105e-16
+
+Cantilever with transverse tip load
+===================================
+Quantity | Reference | Solver | Abs error | Rel error | Pass/fail
+---------+-----------+--------+-----------+-----------+----------
+support reaction node 1 FZ [N] | 5000 | 5000 | 1.819e-12 | 3.638e-16 | PASS
+support reaction node 1 MY [N*m] | -15000 | -15000 | 1.819e-12 | 1.213e-16 | PASS
+maximum internal moment magnitude [N*m] | 15000 | 15000 | 1.819e-12 | 1.213e-16 | PASS
+tip vertical displacement [m] | -0.01125 | -0.01125 | 1.735e-18 | 1.542e-16 | PASS
+
+Tip vertical displacement refinement
+Elements/member | Solver value | Abs error to ref | Change from previous
+-----------------+--------------+-----------------+---------------------
+              1 | -0.01125 m | 1.735e-18 | n/a
+              2 | -0.01125 m | 6.939e-18 | 8.674e-18
+              4 | -0.01125 m | 7.806e-17 | 7.112e-17
+              8 | -0.01125 m | 1.703e-15 | 1.625e-15
+
+Symmetric pinned-top portal idealization under lateral load
+===========================================================
+Quantity | Reference | Solver | Abs error | Rel error | Pass/fail
+---------+-----------+--------+-----------+-----------+----------
+base reaction node 1 FX [N] | -5000 | -5000 | 0.000e+00 | 0.000e+00 | PASS
+base reaction node 1 MY [N*m] | -15000 | -15000 | 1.819e-12 | 1.213e-16 | PASS
+base reaction node 2 FX [N] | -5000 | -5000 | 0.000e+00 | 0.000e+00 | PASS
+base reaction node 2 MY [N*m] | -15000 | -15000 | 1.819e-12 | 1.213e-16 | PASS
+maximum column internal moment magnitude [N*m] | 15000 | 15000 | 1.819e-12 | 1.213e-16 | PASS
+pinned column-top end moment [N*m] | 0 | 0 | 0.000e+00 | n/a (zero ref) | PASS
+top-node sway at node 3 [m] | 0.0028125 | 0.0028125 | 4.337e-19 | 1.542e-16 | PASS
+top-node sway at node 4 [m] | 0.0028125 | 0.0028125 | 4.337e-19 | 1.542e-16 | PASS
+
+Top-node UX sway refinement
+Elements/member | Solver value | Abs error to ref | Change from previous
+-----------------+--------------+-----------------+---------------------
+              1 | 0.0028125 m | 4.337e-19 | n/a
+              2 | 0.0028125 m | 4.337e-19 | 8.674e-19
+              4 | 0.0028125 m | 1.344e-17 | 1.388e-17
+              8 | 0.0028125 m | 2.264e-16 | 2.398e-16
+
+Top-end local moments are recovered from the solved member stiffness and releases.

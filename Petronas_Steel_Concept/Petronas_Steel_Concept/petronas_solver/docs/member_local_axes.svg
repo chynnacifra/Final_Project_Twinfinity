@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title description">
+  <title id="title">Local axes and member-force sign convention</title>
+  <desc id="description">A member runs from start i to end j along local x. Local y and z are perpendicular right-handed axes. End resisting actions q are opposite to member actions on the joint. Section forces are cut actions on the left segment.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/>
+    </marker>
+    <style>
+      text { font-family: Segoe UI, Arial, sans-serif; fill: #202124; }
+      .head { font-size: 24px; font-weight: 600; }
+      .label { font-size: 18px; }
+      .small { font-size: 15px; }
+      .member { stroke: #202124; stroke-width: 10; stroke-linecap: round; }
+      .axis { stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .force { stroke: #6a1b9a; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="500" fill="#ffffff"/>
+  <text x="40" y="48" class="head">Member local axes and result sign convention</text>
+
+  <circle cx="150" cy="235" r="13" fill="#202124"/>
+  <circle cx="530" cy="235" r="13" fill="#202124"/>
+  <line x1="150" y1="235" x2="530" y2="235" class="member"/>
+  <text x="132" y="276" class="label">i (start)</text>
+  <text x="516" y="276" class="label">j (end)</text>
+  <line x1="150" y1="235" x2="330" y2="235" class="axis" stroke="#d93025"/>
+  <text x="335" y="242" class="label" fill="#d93025">local x: i to j</text>
+  <line x1="150" y1="235" x2="150" y2="105" class="axis" stroke="#188038"/>
+  <text x="165" y="112" class="label" fill="#188038">local y</text>
+  <line x1="150" y1="235" x2="68" y2="300" class="axis" stroke="#1a73e8"/>
+  <text x="42" y="330" class="label" fill="#1a73e8">local z</text>
+
+  <text x="625" y="145" class="label" font-weight="600">Actions and signs</text>
+  <line x1="625" y1="190" x2="760" y2="190" class="force"/>
+  <text x="625" y="220" class="small">q = K<tspan baseline-shift="sub">c</tspan>d - f<tspan baseline-shift="sub">c</tspan></text>
+  <text x="625" y="248" class="small">Element resisting nodal action</text>
+  <line x1="760" y1="290" x2="625" y2="290" class="force"/>
+  <text x="625" y="320" class="small">Member action on joint = -q</text>
+
+  <line x1="150" y1="392" x2="530" y2="392" stroke="#5f6368" stroke-width="2" stroke-dasharray="8 7"/>
+  <line x1="340" y1="392" x2="340" y2="348" class="force"/>
+  <text x="360" y="365" class="small">section cut</text>
+  <text x="40" y="455" class="small">Section resultants are the cut actions on the left segment; forces follow +x/+y/+z and moments use the right-hand rule.</text>
+</svg>

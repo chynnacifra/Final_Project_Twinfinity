@@ -1,0 +1,5 @@
+
+petronas_solver/data/reference/NSCP 2015.pdf
+
+# Generated analysis caches are recreated locally when a model is opened.
+petronas_solver/data/models/*.results.zip
